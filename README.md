@@ -21,3 +21,5 @@ A field notebook with measurements of my AI-assisted development workflow, from 
 - The English translation was done by Gemini, with automatic validation and a spot check (I did not review the whole translation).
 - Each note's badge shows how well it is proven. Several results come from one project and one round.
 - The workflow is at https://github.com/ArthurFigg/claude-dev-flow
+
+A versão anterior deste jardim está na tag `antes-jardim-novo`. / The previous version is in the `antes-jardim-novo` tag.
